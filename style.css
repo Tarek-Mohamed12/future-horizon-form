@@ -259,7 +259,6 @@ header {
             rgba(14, 30, 56, 0.62) 0%,
             rgba(14, 30, 56, 0.42) 58%,
             rgba(14, 30, 56, 0.24) 100%),
-        background-image: url("./images/hero-cover.png"); center / cover no-repeat #0e1e38;
 
     height: 85vh;
 
