@@ -251,6 +251,7 @@ header {
    HERO
 ========================================== */
 
+
 .hero {
     position: relative;
 
@@ -259,110 +260,23 @@ header {
             rgba(14, 30, 56, 0.62) 0%,
             rgba(14, 30, 56, 0.42) 58%,
             rgba(14, 30, 56, 0.24) 100%),
+        url("./images/hero-cover.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 
     height: 85vh;
-
     min-height: 600px;
 
     display: flex;
-
     align-items: center;
-
     justify-content: center;
 
     text-align: center;
-
     color: var(--white);
 }
 
-
-.hero-content {
-    max-width: 900px;
-
-    padding: 0 20px;
-}
-
-
-.hero-badge {
-    display: inline-flex;
-
-    align-items: center;
-
-    gap: 8px;
-
-    background: rgba(212, 175, 55, 0.15);
-
-    border: 1px solid var(--gold-primary);
-
-    color: var(--gold-primary);
-
-    padding: 6px 16px;
-
-    border-radius: 30px;
-
-    font-size: 0.85rem;
-
-    letter-spacing: 2px;
-
-    text-transform: uppercase;
-
-    margin-bottom: 20px;
-}
-
-
-.hero h1 {
-    font-size: 3.5rem;
-
-    color: var(--gold-primary);
-
-    margin-bottom: 10px;
-
-    line-height: 1.2;
-
-    text-shadow:
-        0 4px 15px rgba(0, 0, 0, 0.5);
-}
-
-
-.hero-subtitle {
-    font-size: 1.2rem;
-
-    letter-spacing: 4px;
-
-    text-transform: uppercase;
-
-    margin-bottom: 25px;
-
-    color: var(--white);
-}
-
-
-.hero-slogan {
-    font-size: 1.35rem;
-
-    font-weight: 300;
-
-    font-style: italic;
-
-    border-top:
-        1px solid rgba(212, 175, 55, 0.4);
-
-    border-bottom:
-        1px solid rgba(212, 175, 55, 0.4);
-
-    padding: 15px 0;
-
-    margin-bottom: 35px;
-}
-
-
-.hero-buttons {
-    display: flex;
-
-    gap: 20px;
-
-    justify-content: center;
-}
 
 
 /* Hero Buttons */
