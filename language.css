@@ -1,0 +1,52 @@
+.language-switch {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font: 700 13px/1.25 Cairo,Arial,sans-serif;
+  white-space: nowrap;
+  padding: 9px 12px;
+  min-height: 38px;
+  cursor: pointer;
+  border: 1px solid #d4af37;
+  border-radius: 4px;
+  color: #f3e5ab;
+  background: transparent;
+}
+.language-switch:hover {background:#d4af37;color:#0e1e38;}
+.language-switch:focus-visible {outline:2px solid #fff;outline-offset:3px;}
+html[lang="ar"] body[data-page="home"],
+html[lang="ar"] body[data-page="home"] :is(h1,h2,h3,h4,.brand-title,.motto-text) {font-family:Cairo,Arial,sans-serif;letter-spacing:0;}
+html[lang="ar"] body[data-page="home"] :is(.hero-subtitle,.hero-slogan,.nav-links a,.section-subtitle,.logo-text .main-title,.logo-text .sub-title) {letter-spacing:0;}
+html[dir="rtl"] .footer-links .fa-angle-right {transform:scaleX(-1);}
+html[dir="rtl"] .footer-links a:hover {padding-left:0;padding-right:5px;}
+body[data-page="home"] .nav-links {gap:18px;}
+body[data-page="home"] .btn-apply {display:inline-block;white-space:nowrap;}
+body[data-page="home"] .navbar {gap:12px;padding-inline:12px;}
+@media(max-width:1100px) and (min-width:769px) {
+  body[data-page="home"] .nav-links {gap:10px;flex-wrap:wrap;justify-content:flex-end;}
+  body[data-page="home"] .nav-links a {font-size:.75rem;}
+}
+@media(max-width:768px) {
+  body[data-page="home"] .navbar {gap:8px;padding-inline:10px;}
+  body[data-page="home"] .navbar .school-logo {max-width:31vw;}
+  body[data-page="home"] .nav-links {display:flex;gap:6px;}
+  body[data-page="home"] .nav-links > li:not(.apply-entry):not(.language-entry) {display:none;}
+  body[data-page="home"] .nav-links .btn-apply {padding:9px 9px;font-size:11px;}
+  body[data-page="home"] .language-switch {padding:7px 8px;font-size:12px;min-height:34px;}
+}
+.form-header-actions {
+  display:flex;align-items:center;gap:12px;position:absolute;inset-inline-end:12px;top:50%;transform:translateY(-50%);
+}
+.topbar-content .form-header-actions .back-link {position:static;transform:none;}
+html[dir="ltr"] body[data-page="form"] {font-family:Arial,sans-serif;}
+html[dir="ltr"] body[data-page="form"] :is(.form-layout,.field-label,fieldset.field .radios,.field input:not([type=radio]),.field select,.field textarea) {direction:ltr;}
+html[dir="ltr"] body[data-page="form"] :is(.field-label,fieldset.field legend,.field input[type=date]) {text-align:left;}
+html[dir="ltr"] body[data-page="form"] .notice {border-right:0;border-left:4px solid #d4af37;}
+html[dir="ltr"] body[data-page="form"] .vertical-steps ol:before {right:auto;left:18px;}
+html[dir="ltr"] body[data-page="form"] .btn {font-family:Arial,sans-serif;}
+@media(max-width:768px) {
+  .form-header-actions {position:static;transform:none;justify-content:center;flex-wrap:wrap;}
+  html[dir="ltr"] body[data-page="form"] .vertical-steps ol:before {left:14px;}
+}
+@media print {.language-switch,.form-header-actions {display:none!important;}}
